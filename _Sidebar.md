@@ -3,4 +3,4 @@
 * [网络收集](https://github.com/bmqy/workflow/wiki/网络收集)
 * [Schemes](https://github.com/bmqy/workflow/wiki/url-schemes)
 * [作者网站（请新标签打开）](http://www.bmqy.net/)
-* [作者Q群（请新标签打开）](http://qm.qq.com/cgi-bin/qm/qr?k=sdtktWV_uZESkOmLpArK-85fNQ-t3jek)
+* [作者 Q群（请新标签打开）](http://qm.qq.com/cgi-bin/qm/qr?k=sdtktWV_uZESkOmLpArK-85fNQ-t3jek)
