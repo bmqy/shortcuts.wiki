@@ -1,1 +1,1 @@
-@[bmqy](http://www.bmqy.net/) 2018
+@2018 [bmqy](http://www.bmqy.net/)
