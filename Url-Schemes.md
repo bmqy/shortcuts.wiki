@@ -16,6 +16,6 @@
 | googlechrome:// |启动Chrome浏览器   |
 | ucbrowser:// |启动UC浏览器   |
 | mqqbrowser:// |启动QQ浏览器   |
-| mqqbrowser://url=<url> |启动QQ浏览器并打开指定链接地址   |
+| mqqbrowser://url=\<url\> |启动QQ浏览器并打开指定链接地址   |
 
 > 注：不定期更新中
