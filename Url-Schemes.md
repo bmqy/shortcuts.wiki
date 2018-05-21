@@ -10,6 +10,11 @@
 | sinaweibo:// | 启动微博   |
 | **墨客** \| [more](http://moke.com/moke/url_schemes.html)            |
 | moke:///     | 启动墨客   |
+|**Cosmos** \| [more](http://apps.kittenyang.com/cosmos/faq/)  |
+|cosmos://    |启动Cosmos    |
+|cosmos://hot   |打开热门页面  |
+|cosmos://post   |   打开发微博页面|
+|cosmos://detail?link==微博链接   |打开某条微博   |
 | **支付宝**                 |
 | alipays://   | 启动支付宝 |
 | **浏览器**           |
