@@ -8,6 +8,7 @@
 | weixin://    | 启动微信   |
 | **微博**                   |
 | sinaweibo:// | 启动微博   |
+|sinaweibo://fragmentpage?containerid=102803&needlocation=1|进入热门微博 |
 | weibointernational:// | 启动微博国际版   |
 | **墨客** \| [more](http://moke.com/moke/url_schemes.html)            |
 | moke:///     | 启动墨客   |
