@@ -1,5 +1,5 @@
 * [项目首页](https://github.com/bmqy/shortcuts/wiki/home)
-* [原创捷径](https://github.com/bmqy/shortcuts/wiki/原创捷径)
+* [原创捷径](https://github.com/bmqy/shortcuts/wiki/%E5%8E%9F%E5%88%9B%E8%A7%84%E5%88%99)
 * [网络收集](https://github.com/bmqy/shortcuts/wiki/网络收集)
 * [Schemes](https://github.com/bmqy/shortcuts/wiki/url-schemes)
 * [作者网站（请新标签打开）](http://www.bmqy.net/)
