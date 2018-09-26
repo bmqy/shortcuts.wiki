@@ -1,5 +1,5 @@
 * [项目首页](https://github.com/bmqy/workflow/wiki/home)
-* [原创规则](https://github.com/bmqy/workflow/wiki/原创规则)
+* [原创捷径](https://github.com/bmqy/workflow/wiki/原创捷径)
 * [网络收集](https://github.com/bmqy/workflow/wiki/网络收集)
 * [Schemes](https://github.com/bmqy/workflow/wiki/url-schemes)
 * [作者网站（请新标签打开）](http://www.bmqy.net/)
