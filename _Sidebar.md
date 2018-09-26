@@ -1,6 +1,6 @@
 * [项目首页](https://github.com/bmqy/shortcuts/wiki/home)
 * [原创捷径](https://github.com/bmqy/shortcuts/wiki/%E5%8E%9F%E5%88%9B%E6%8D%B7%E5%BE%84)
-* [网络收集](https://github.com/bmqy/shortcuts/wiki/网络收集)
+* [网络收集](https://github.com/bmqy/shortcuts/wiki/%E7%BD%91%E7%BB%9C%E6%94%B6%E9%9B%86)
 * [Schemes](https://github.com/bmqy/shortcuts/wiki/url-schemes)
 * [作者网站（请新标签打开）](http://www.bmqy.net/)
 * [作者 Q群（请新标签打开）](http://qm.qq.com/cgi-bin/qm/qr?k=sdtktWV_uZESkOmLpArK-85fNQ-t3jek)
